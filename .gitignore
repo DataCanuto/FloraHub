@@ -1,0 +1,24 @@
+# Dependencias e builds
+node_modules/
+target/
+dist/
+build/
+
+# Variaveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# IDEs e sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Fontes de referência (PDFs grandes; o link oficial fica em fontes/README.md)
+fontes/*.pdf
